@@ -5,7 +5,7 @@ Update 27/06/2023.  This is an active R&D project.  Details to follow.
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/gtil/) · [Code docs](https://docs.ditronix.net/code/GTIL-Grid-Tie-Current-Limiter/) · [GitHub Wiki](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/wiki)
+[Project overview](https://docs.ditronix.net/projects/gtil/) · [Code docs](https://docs.ditronix.net/code/GTIL-Grid-Tie-Current-Limiter/) · [GitHub Wiki](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 Remember!

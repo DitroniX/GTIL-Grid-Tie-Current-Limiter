@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **GTIL Grid-Tie Current Lim
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/gtil/) · [GitHub Wiki](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/wiki)
+[Project overview](https://docs.ditronix.net/projects/gtil/) · [GitHub Wiki](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 This folder currently contains documentation. There are no example source files in this folder.
