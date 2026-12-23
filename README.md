@@ -2,7 +2,11 @@
 
 Update 27/06/2023.  This is an active R&D project.  Details to follow.
 
+<!-- ditronix-guide-links -->
+## Find a guide
 
+[Project overview](https://docs.ditronix.net/projects/gtil/) · [Code docs](https://docs.ditronix.net/code/GTIL-Grid-Tie-Current-Limiter/) · [GitHub Wiki](https://github.com/DitroniX/GTIL-Grid-Tie-Current-Limiter/wiki)
+<!-- /ditronix-guide-links -->
 
 Remember!
 - Our SDKs are WeMos D1 Mini flashing compatible
